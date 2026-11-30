@@ -1,9 +1,9 @@
 {
-  "surum": "3.0.19",
+  "surum": "3.0.20",
   "kritik": false,
-  "yenilikler": "Yeni v3 arayuzu (tamamen yenilendi)\nKasalar: tahsilat secip silme\nCari ekstre (musteri ve tedarikci) firma basliklı belge\nMusteri carisinde en yeni kayit ustte\nAcilista otomatik guncelleme kontrolu, Indir ve Kur\nPencere tam ekran acilir",
-  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.19/ServisYonetim.zip",
-  "sha256": "f5bf39f10f7d9ed2cd924c0b5035258f0571d2f0318d6ac309e3c634c6e18819",
+  "yenilikler": "v2 lisansi v3'e otomatik tasinir (lisans ekrani cikmaz)\nPencere basligi ve sol ustte Firma Bilgileri'ndeki ad gorunur",
+  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.20/ServisYonetim.zip",
+  "sha256": "475aa5c440e1a2d04dc84e1a71cf59ea5aae4fad77f0d26b964f640f8215b4ea",
   "hedef_lisanslar": [
     "FCA9-2BA4-A5E7-A81A"
   ]
