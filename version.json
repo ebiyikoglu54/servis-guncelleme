@@ -1,10 +1,8 @@
 {
   "surum": "3.0.20",
   "kritik": false,
-  "yenilikler": "v2 lisansi v3'e otomatik tasinir (lisans ekrani cikmaz)\nPencere basligi ve sol ustte Firma Bilgileri'ndeki ad gorunur",
+  "yenilikler": "Yeni v3 arayuzu - program tamamen yenilendi\nKasalar: tahsilat secip silme, tedarikci kasasi tek kartta\nMusteri ve tedarikci cari ekstresi firma baslikli belge olarak yazdirilir\nMusteri carisinde en yeni hareket ustte\nPencere tam ekran acilir\nGuncellemeler artik acilista otomatik kontrol edilir\nTum kayitlariniz ve lisansiniz aynen korunur",
   "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.20/ServisYonetim.zip",
   "sha256": "475aa5c440e1a2d04dc84e1a71cf59ea5aae4fad77f0d26b964f640f8215b4ea",
-  "hedef_lisanslar": [
-    "FCA9-2BA4-A5E7-A81A"
-  ]
+  "hedef_lisanslar": []
 }
