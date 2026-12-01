@@ -1,8 +1,8 @@
 {
-  "surum": "3.0.20",
+  "surum": "3.0.23",
   "kritik": false,
-  "yenilikler": "Yeni v3 arayuzu - program tamamen yenilendi\nKasalar: tahsilat secip silme, tedarikci kasasi tek kartta\nMusteri ve tedarikci cari ekstresi firma baslikli belge olarak yazdirilir\nMusteri carisinde en yeni hareket ustte\nPencere tam ekran acilir\nGuncellemeler artik acilista otomatik kontrol edilir\nTum kayitlariniz ve lisansiniz aynen korunur",
-  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.20/ServisYonetim.zip",
-  "sha256": "475aa5c440e1a2d04dc84e1a71cf59ea5aae4fad77f0d26b964f640f8215b4ea",
+  "yenilikler": "Periyodik bakim hatirlatma: e-posta ve SMS ile otomatik hatirlatma\nListede olmayan malzemeyi is emrine ve teklife elle ekleme (urun karti otomatik acilir)\nKayitli olmayan tedarikciye yapilan odemeyi isleme, Kasalar'da aciklama sutunu\nE-posta ve SMS ayarlarinda baglanti testi ve test gonderimi\nYeni v3 arayuzu - tum kayitlariniz ve lisansiniz aynen korunur",
+  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.23/ServisYonetim.zip",
+  "sha256": "be6a5fd183e92db03d5885530adf340773777f05624e2cc552d538f3f73c96b7",
   "hedef_lisanslar": []
 }
