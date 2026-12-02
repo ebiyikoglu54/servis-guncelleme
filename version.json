@@ -1,8 +1,8 @@
 {
-  "surum": "3.0.23",
+  "surum": "3.0.24",
   "kritik": false,
-  "yenilikler": "Periyodik bakim hatirlatma: e-posta ve SMS ile otomatik hatirlatma\nListede olmayan malzemeyi is emrine ve teklife elle ekleme (urun karti otomatik acilir)\nKayitli olmayan tedarikciye yapilan odemeyi isleme, Kasalar'da aciklama sutunu\nE-posta ve SMS ayarlarinda baglanti testi ve test gonderimi\nYeni v3 arayuzu - tum kayitlariniz ve lisansiniz aynen korunur",
-  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.23/ServisYonetim.zip",
-  "sha256": "be6a5fd183e92db03d5885530adf340773777f05624e2cc552d538f3f73c96b7",
+  "yenilikler": "Iscilik satir satir eklenir, is emrinde altta listelenir\nIscilikler Malzemeler'de gorunur, duzenlenip silinebilir\nMalzeme satirlarinda Duzenle (adet farki stoka islenir)\nPeriyodik bakim hatirlatma (e-posta + SMS)\nListede olmayan malzemeyi elle ekleme, kayitsiz tedarikci odemesi\nTum kayitlariniz ve lisansiniz aynen korunur",
+  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.24/ServisYonetim.zip",
+  "sha256": "c9e7d63132a82f7308b0f7cb85f9baaa70472e5bc9ad6186cc1ab642aab44f5c",
   "hedef_lisanslar": []
 }
