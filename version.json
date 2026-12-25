@@ -1,8 +1,8 @@
 {
-  "surum": "3.0.24",
+  "surum": "3.0.25",
   "kritik": false,
-  "yenilikler": "Iscilik satir satir eklenir, is emrinde altta listelenir\nIscilikler Malzemeler'de gorunur, duzenlenip silinebilir\nMalzeme satirlarinda Duzenle (adet farki stoka islenir)\nPeriyodik bakim hatirlatma (e-posta + SMS)\nListede olmayan malzemeyi elle ekleme, kayitsiz tedarikci odemesi\nTum kayitlariniz ve lisansiniz aynen korunur",
-  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.24/ServisYonetim.zip",
-  "sha256": "c9e7d63132a82f7308b0f7cb85f9baaa70472e5bc9ad6186cc1ab642aab44f5c",
+  "yenilikler": "Liste sayfalari kendi icinde kayar, sutun basliklari sabit kalir\nKasalar'da Secili Tahsilati Sil dugmesi her zaman gorunur\nTedarikci ve musteri cari tablolari kendi kutusunda kayar\nIscilik satir satir, malzeme duzenleme, bakim hatirlatma (e-posta + SMS)\nTum kayitlariniz ve lisansiniz aynen korunur",
+  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.25/ServisYonetim.zip",
+  "sha256": "16580766a556c1809eb2a598b120fd7a4247b2c55c708e7a736c3c086666fc62",
   "hedef_lisanslar": []
 }
