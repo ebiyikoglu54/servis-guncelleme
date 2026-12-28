@@ -1,8 +1,8 @@
 {
-  "surum": "3.0.26",
+  "surum": "3.0.27",
   "kritik": false,
-  "yenilikler": "Ayarlar > Lisans ve Paket yeni tasarim\nMevcut lisansiniz Kurucu Musteri: tum moduller acik, yeniden lisans gerekmez\nListe sayfalari kendi icinde kayar\nIscilik satir satir, bakim hatirlatma (e-posta + SMS)\nTum kayitlariniz ve lisansiniz aynen korunur",
-  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.26/ServisYonetim.zip",
-  "sha256": "2ee5174ef9995399f9913511a0248ec6e5e576c2fd6827b307d6bf2a8dc34b0f",
+  "yenilikler": "Arac duzenleme ve silme\nTeklif duzenleme\nTeklif PDF is emri tasariminda, fiyatli / fiyatsiz\nCari ve tedarikci hareketlerinde yanlis satiri silme\nTum kayitlariniz ve lisansiniz aynen korunur",
+  "indirme_linki": "https://github.com/ebiyikoglu54/servis-guncelleme/releases/download/v3.0.27/ServisYonetim.zip",
+  "sha256": "7a9ddf640b6da2c68f9bcd6fa6772e9058ad280c4cfbca995863ac69cb8292de",
   "hedef_lisanslar": []
 }
